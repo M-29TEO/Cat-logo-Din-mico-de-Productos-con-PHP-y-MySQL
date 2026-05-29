@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Contacto - Jeyson Mateo</title>
+    <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+    <header>
+        <h1>Contacto</h1>
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Escríbeme un mensaje</h2>
+        <p>¿Tienes alguna pregunta o solo quieres saludarme? Completa el formulario y te responderé pronto.</p>
+        
+        <form action="php/enviar.php" method="POST">
+            <div>
+                <label>Nombre:</label>
+                <input type="text" name="nombre" placeholder="Escribe tu nombre" required>
+            </div>
+            <div>
+                <label>Correo electrónico:</label>
+                <input type="email" name="correo" placeholder="tu@email.com" required>
+            </div>
+            <div>
+                <label>Mensaje:</label>
+                <textarea name="mensaje" rows="5" placeholder="Escribe aquí tu mensaje..." required></textarea>
+            </div>
+            <button type="submit">Enviar mensaje</button>
+        </form>
+    </main>
+
+    <footer>
+        <p>Creado por Jeyson Mateo Astudillo Castro - 2026</p>
+    </footer>
+</body>
+</html>
